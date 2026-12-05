@@ -56,3 +56,5 @@ body:
       label: Credit
       options:
         - label: You may credit me by my GitHub username as a tester of this lesson.
+        - label: The photo and text I send here are my own, and I license them under CC BY 4.0, as described in CONTRIBUTING.md.
+          required: true

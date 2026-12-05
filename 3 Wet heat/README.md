@@ -21,4 +21,4 @@ Poultry is poached to 74 °C. The risk with stock and stew comes afterwards: bot
 
 ## Status
 
-Draft. Nobody has cooked these lessons yet, so the amounts and times are untested. If you cook one, please file a [test cook report](https://github.com/cooklang/cooking-course/issues/new?template=test-cook-report.yml).
+Draft. Nobody has cooked these lessons yet, so the amounts and times are untested. To cook one for the course, claim it and send a photo and your fixes: see [how to contribute](https://github.com/cooklang/cooking-course/blob/main/CONTRIBUTING.md).

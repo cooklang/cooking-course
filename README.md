@@ -80,6 +80,7 @@ Inside the file:
   another module.
 - The front matter records the lesson number, the technique and the lesson's `status`:
   `draft`, `testing` or `tested`.
+  Once people have cooked it, a `cooked_by` list names them (if they asked for credit).
 - Every claim about why something works has a source, kept in a `--` comment beside the
   note that makes it.
 
@@ -95,15 +96,17 @@ notes in cook mode is being worked on.
 
 A web version of the lessons and a weekly email are planned.
 
-## Testing a lesson
+## Cooking a lesson for the course
 
-Lessons need test cooks. If you cook one, open a
-[test cook report](../../issues/new?template=test-cook-report.yml): did it work, how long
-things really took, where you got lost, and a photo if you have one. A lesson moves from
-`testing` to `tested` after two people have cooked it and reported back.
+Lessons need test cooks. The process is in [CONTRIBUTING.md](CONTRIBUTING.md):
 
-Pick any lesson; module 0 has the plain versions.
+1. Pick a lesson with fewer than two [claims](https://github.com/cooklang/cooking-course/issues?q=is%3Aissue+label%3Aclaim).
+2. Claim it with a [Cook a lesson](https://github.com/cooklang/cooking-course/issues/new?template=cook-a-lesson.yml) issue.
+3. Cook it as written within two weeks, noting real timings and where you had to guess.
+4. Open a pull request with a photo of the result, your fixes to the lesson, and your report.
 
+A lesson moves to `tested` after two people have cooked it and their changes are merged.
+Module 0 has the plain versions, if you want somewhere to start.
 ## Licence
 
 The lessons, notes and photos in this repository are licensed under
@@ -111,4 +114,6 @@ The lessons, notes and photos in this repository are licensed under
 you give credit. Credit "Cooklang cooking course" with a link to this repository.
 
 Videos linked from lessons belong to their owners and are not covered by this licence.
-If you send a correction or a photo, you agree to it being published under the same licence.
+Contributions are accepted under the same licence: by sending a photo, text or a change,
+you confirm it is your own work and license it under CC BY 4.0. Details are in
+[CONTRIBUTING.md](CONTRIBUTING.md#licence-of-what-you-send).

@@ -1,0 +1,72 @@
+name: Cook a lesson
+description: Claim a lesson you are going to cook, so two people don't test the same one at once.
+title: "Cook <lesson number and name>, e.g. Cook 0.1 Plain rice"
+labels: ["claim"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for cooking a lesson. Before you claim one, check the [claims](https://github.com/cooklang/cooking-course/issues?q=is%3Aissue+label%3Aclaim): a lesson is free while it has **fewer than two** claims, counting open claims and claims closed as completed.
+
+        **Put the lesson number and name in the title**, for example `Cook 1.1 Crispy chicken thighs`, so others can find your claim.
+
+        A claim lasts two weeks. The full process is in [CONTRIBUTING.md](https://github.com/cooklang/cooking-course/blob/main/CONTRIBUTING.md).
+  - type: dropdown
+    id: lesson
+    attributes:
+      label: Lesson
+      options:
+        - "0.1 Plain rice"
+        - "0.2 Buttered pasta"
+        - "0.3 Boiled eggs, soft to hard"
+        - "0.4 Blanched green beans"
+        - "1.1 Crispy chicken thighs"
+        - "1.2 Mushrooms on toast"
+        - "1.3 Steak with pan sauce"
+        - "1.4 Any-vegetable stir-fry"
+        - "2.1 Tray of roast vegetables"
+        - "2.2 Roast chicken"
+        - "2.3 Slow-baked salmon"
+        - "2.4 Sheet-pan dinner"
+        - "3.1 Tomato soup"
+        - "3.2 Poached chicken and stock"
+        - "3.3 Beef stew"
+        - "3.4 Any-bean soup"
+        - "4.1 French omelette"
+        - "4.2 Green salad with vinaigrette"
+        - "4.3 Mayonnaise"
+        - "4.4 Carbonara"
+        - "5.1 Rice pilaf"
+        - "5.2 Spaghetti aglio e olio"
+        - "5.3 Mashed potatoes"
+        - "5.4 Fried rice"
+        - "6.1 Bitter leaf salad"
+        - "6.2 Lentils with lemon"
+        - "6.3 Tomato pasta, tuned"
+        - "6.4 Chickpea stew, fixed"
+        - "7.1 Tomato salsa"
+        - "7.2 Chimichurri"
+        - "7.3 Coleslaw"
+        - "7.4 Diced vegetable soup"
+        - "8.1 Slow-cooker beef chilli"
+        - "8.2 Air-fryer potato wedges"
+        - "8.3 Pressure-cooker risotto"
+        - "8.4 Microwave jacket potatoes"
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: When will you cook it?
+      description: A date or "this weekend" is enough.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you claim
+      options:
+        - label: I checked the claims, and this lesson has fewer than two.
+          required: true
+        - label: I read the lesson's `Safety:` notes, if it has any.
+          required: true
+        - label: What I send (photo, text, changes) is my own work, and I license it under CC BY 4.0, as described in CONTRIBUTING.md.
+          required: true
